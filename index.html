@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Misto Cafe — Coffee Shop | Nagpur</title>
+  <meta name="description"
+    content="Misto Cafe is Nagpur's cozy coffee shop in Nandanvan. Premium coffees, shakes, and snacks. Open 3 PM – 11 PM daily. Visit us at Darshan Colony, Nagpur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bungee&family=Dancing+Script:wght@700&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">misto<span>cafe</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#visit" class="nav-link">Visit</a></li>
+      </ul>
+      <button class="nav-cta" id="reserveBtn">Reserve</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating collage elements -->
+    <div class="collage-element collage-stamp">
+      <div class="stamp-inner">
+        <span class="stamp-label">EST.</span>
+        <span class="stamp-year">2025</span>
+      </div>
+    </div>
+    <div class="collage-element collage-badge">
+      <div class="badge-inner">
+        <span>Open</span>
+        <span>Daily</span>
+        <span class="badge-hours">3pm – 11pm</span>
+      </div>
+    </div>
+    <div class="collage-element collage-tag espresso-tag">☕ Coffee</div>
+    <div class="collage-element collage-tag beer-tag">🥤 Cold Drinks</div>
+
+    <!-- Hero center content -->
+    <div class="hero-content">
+      <p class="hero-eyebrow">Premium Coffee Shop · Nagpur</p>
+      <h1 class="hero-logo">mistocafe</h1>
+      <p class="hero-tagline">Coffee · Cold Brew · Shakes · Bites · Cozy Vibes</p>
+      <div class="hero-ctas">
+        <a href="#menu" class="btn btn-primary">Explore the Menu</a>
+        <a href="#visit" class="btn btn-ghost">Find Us in Nagpur</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       INTRO / ABOUT BRIEF
+  ============================================================ -->
+  <section id="about-brief" class="intro-section">
+    <!-- Decorative sticker badge -->
+    <div class="sticker sticker-tl">Nagpur's<br />Fav<br />Cafe ☕</div>
+
+    <div class="intro-inner">
+      <div class="intro-image-wrap">
+        <img src="images/espresso.png" alt="Premium coffee at Misto Cafe Nagpur" class="intro-image" loading="lazy" />
+        <div class="intro-img-badge">
+          <span>Since</span>
+          <span class="badge-big">2025</span>
+        </div>
+      </div>
+      <div class="intro-text">
+        <p class="intro-overline">Nagpur's Favourite Coffee Spot</p>
+        <h2 class="intro-heading dancing">Where Every Sip Feels<br />Like Home</h2>
+        <p class="intro-body">
+          Nestled in the heart of Nandanvan, Nagpur, Misto Cafe is your cozy evening escape — a warm, welcoming
+          coffee shop crafting the city's finest brews and refreshing cold drinks. We've been serving smiles
+          and sips since 2025 at Darshan Colony.
+        </p>
+        <p class="intro-body">
+          Whether you're catching up with friends over a creamy cappuccino, cooling down with an iced cold brew,
+          or savouring a quick bite — Misto Cafe is Nagpur's perfect hangout spot.
+        </p>
+        <a href="#about" class="link-arrow">Our full story &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DUAL CONCEPT CALLOUT
+  ============================================================ -->
+  <section class="dual-concept">
+    <div class="dual-card espresso-card">
+      <div class="dual-card-img">
+        <img src="images/espresso.png" alt="Hot Coffee at Misto Cafe Nagpur" loading="lazy" />
+      </div>
+      <div class="dual-card-content">
+        <div class="dual-icon">☕</div>
+        <h3>Hot Beverages</h3>
+        <p class="dual-hours">Open 3pm – 11pm</p>
+        <p>Perfectly brewed espresso, rich cappuccinos, creamy lattes, and aromatic filter coffee — each cup
+          thoughtfully crafted for the true coffee lover in Nagpur.</p>
+        <a href="#menu" class="btn btn-outline-dark">Coffee Menu →</a>
+      </div>
+    </div>
+    <div class="dual-divider">
+      <div class="dual-divider-line"></div>
+      <div class="dual-divider-circle">
+        <span>+</span>
+      </div>
+      <div class="dual-divider-line"></div>
+    </div>
+    <div class="dual-card taproom-card">
+      <div class="dual-card-img">
+        <img src="images/beer.png" alt="Cold Drinks at Misto Cafe Nagpur" loading="lazy" />
+      </div>
+      <div class="dual-card-content">
+        <div class="dual-icon">🥤</div>
+        <h3>Cold Beverages & Bites</h3>
+        <p class="dual-hours">Open 3pm – 11pm</p>
+        <p>Beat the Nagpur heat with our refreshing cold brews, frappés, smoothies, and chilled shakes — paired with
+          delicious snacks and bites to keep you fuelled.</p>
+        <a href="#menu" class="btn btn-outline-dark">Full Menu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MENU SECTION
+  ============================================================ -->
+  <section id="menu" class="menu-section">
+    <div class="menu-bg-stripes"></div>
+
+    <!-- Collage cutouts flanking the menu -->
+    <div class="menu-cutout menu-cutout-left">
+      <svg viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="100" rx="55" ry="95" fill="#8cb19e" opacity="0.18" />
+        <text x="50%" y="50%" text-anchor="middle" fill="#5c3d1e" font-size="28" font-family="Bungee" dy="-10">☕</text>
+        <text x="50%" y="50%" text-anchor="middle" fill="#5c3d1e" font-size="11" font-family="Montserrat"
+          dy="20">ARTISAN</text>
+      </svg>
+    </div>
+    <div class="menu-cutout menu-cutout-right">
+      <svg viewBox="0 0 120 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="100" rx="55" ry="95" fill="#a61a0e" opacity="0.12" />
+        <text x="50%" y="50%" text-anchor="middle" fill="#5c3d1e" font-size="28" font-family="Bungee" dy="-10">🍺</text>
+        <text x="50%" y="50%" text-anchor="middle" fill="#5c3d1e" font-size="11" font-family="Montserrat"
+          dy="20">CRAFT</text>
+      </svg>
+    </div>
+
+    <div class="menu-card">
+      <div class="menu-header">
+        <p class="menu-overline">Our Menu</p>
+        <h2 class="menu-title">What We Pour</h2>
+        <p class="menu-subtitle">Crafted with intention. Served with care.</p>
+      </div>
+
+      <!-- Menu Tabs -->
+      <div class="menu-tabs" role="tablist">
+        <button class="menu-tab active" id="tab-espresso" data-tab="espresso" role="tab" aria-selected="true">Hot
+          Coffee</button>
+        <button class="menu-tab" id="tab-cold" data-tab="cold" role="tab" aria-selected="false">Cold Drinks</button>
+        <button class="menu-tab" id="tab-beer" data-tab="beer" role="tab" aria-selected="false">Snacks &amp;
+          Pizza</button>
+        <button class="menu-tab" id="tab-bites" data-tab="bites" role="tab" aria-selected="false">Bites &amp;
+          Sweets</button>
+      </div>
+
+      <!-- Tab Panels -->
+      <div class="menu-panels">
+
+        <!-- Espresso Panel -->
+        <div class="menu-panel active" id="panel-espresso" role="tabpanel">
+          <div class="menu-cols">
+            <div class="menu-col">
+              <h4 class="menu-category">ESPRESSO</h4>
+              <ul class="menu-list">
+                <li><span>Espresso</span><span>₹80</span></li>
+                <li><span>Cappuccino</span><span>₹120</span></li>
+                <li><span>Flat White</span><span>₹130</span></li>
+                <li><span>Americano</span><span>₹100</span></li>
+                <li><span>Macchiato</span><span>₹110</span></li>
+                <li><span>Filter Coffee</span><span>₹80</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">LATTES</h4>
+              <p class="menu-note">Available hot or iced</p>
+              <ul class="menu-list">
+                <li><span>Classic Latte</span><span>₹140</span></li>
+                <li><span>Vanilla Latte</span><span>₹160</span></li>
+                <li><span>Hazelnut Latte</span><span>₹160</span></li>
+                <li><span>Salted Caramel Latte</span><span>₹170</span></li>
+                <li><span>Dalgona Coffee</span><span>₹150</span></li>
+                <li><span>Seasonal Special</span><span>Ask us!</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">INDIAN SPECIALS</h4>
+              <ul class="menu-list">
+                <li><span>Masala Chai Latte</span><span>₹90</span></li>
+                <li><span>Turmeric Haldi Coffee</span><span>₹110</span></li>
+                <li><span>Rose Milk</span><span>₹100</span></li>
+                <li><span>Badam Milk</span><span>₹120</span></li>
+              </ul>
+              <h4 class="menu-category" style="margin-top:1.5rem">ADD-ONS</h4>
+              <ul class="menu-list">
+                <li><span>Extra Shot</span><span>+₹30</span></li>
+                <li><span>Flavour Syrup</span><span>+₹20</span></li>
+                <li><span>Oat / Almond Milk</span><span>+₹30</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cold Brew Panel -->
+        <div class="menu-panel" id="panel-cold" role="tabpanel">
+          <div class="menu-cols">
+            <div class="menu-col">
+              <h4 class="menu-category">COLD BREW</h4>
+              <ul class="menu-list">
+                <li><span>Classic Cold Brew</span><span>₹160</span></li>
+                <li><span>Nitro Cold Brew</span><span>₹180</span></li>
+                <li><span>Cold Brew Float</span><span>₹200</span></li>
+                <li><span>Vanilla Cold Brew</span><span>₹190</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">SHAKES &amp; SMOOTHIES</h4>
+              <ul class="menu-list">
+                <li><span>Chocolate Shake</span><span>₹160</span></li>
+                <li><span>Strawberry Shake</span><span>₹160</span></li>
+                <li><span>Mango Smoothie</span><span>₹150</span></li>
+                <li><span>Oreo Shake</span><span>₹180</span></li>
+                <li><span>Banana Boost</span><span>₹150</span></li>
+                <li><span>Mixed Berry Smoothie</span><span>₹170</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">REFRESHERS</h4>
+              <ul class="menu-list">
+                <li><span>Nimbu Pani (Lemonade)</span><span>₹60</span></li>
+                <li><span>Virgin Mojito</span><span>₹100</span></li>
+                <li><span>Iced Tea</span><span>₹90</span></li>
+                <li><span>Soda Float</span><span>₹100</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Snacks Panel -->
+        <div class="menu-panel" id="panel-beer" role="tabpanel">
+          <div class="menu-cols">
+            <div class="menu-col">
+              <h4 class="menu-category">SANDWICHES &amp; WRAPS</h4>
+              <p class="menu-note">Freshly prepared daily</p>
+              <ul class="menu-list">
+                <li><span>Veg Club Sandwich</span><span>₹120</span></li>
+                <li><span>Grilled Paneer Wrap</span><span>₹150</span></li>
+                <li><span>Cheese Burst Toast</span><span>₹110</span></li>
+                <li><span>Mushroom Grilled Sandwich</span><span>₹140</span></li>
+                <li><span>Peri Peri Veg Wrap</span><span>₹150</span></li>
+                <li><span>Chicken Tikka Wrap</span><span>₹180</span></li>
+                <li><span>Chicken Club Sandwich</span><span>₹190</span></li>
+                <li><span>BLT Sandwich</span><span>₹170</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">SMALL PLATES</h4>
+              <ul class="menu-list">
+                <li><span>Loaded Nachos</span><span>₹180</span></li>
+                <li><span>Peri Peri Fries</span><span>₹120</span></li>
+                <li><span>Crispy Corn</span><span>₹130</span></li>
+                <li><span>Paneer Tikka (6 pcs)</span><span>₹200</span></li>
+              </ul>
+              <h4 class="menu-category" style="margin-top:1.5rem">PIZZA (6")</h4>
+              <ul class="menu-list">
+                <li><span>Margherita</span><span>₹200</span></li>
+                <li><span>Paneer Paradise</span><span>₹250</span></li>
+                <li><span>Barbeque Chicken</span><span>₹280</span></li>
+                <li><span>Farm Fresh Veggie</span><span>₹230</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">DESSERTS</h4>
+              <ul class="menu-list">
+                <li><span>Affogato</span><span>₹160</span></li>
+                <li><span>Belgian Waffle</span><span>₹180</span></li>
+                <li><span>Brownie + Ice Cream</span><span>₹150</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bites Panel -->
+        <div class="menu-panel" id="panel-bites" role="tabpanel">
+          <div class="menu-cols">
+            <div class="menu-col">
+              <h4 class="menu-category">BREAKFAST / BRUNCH</h4>
+              <ul class="menu-list">
+                <li><span>Poha</span><span>₹60</span></li>
+                <li><span>Upma</span><span>₹60</span></li>
+                <li><span>Aloo Paratha + Curd</span><span>₹90</span></li>
+                <li><span>Oats Bowl</span><span>₹100</span></li>
+                <li><span>Banana Pancakes</span><span>₹130</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">CAFE SNACKS</h4>
+              <ul class="menu-list">
+                <li><span>Samosa (2 pcs)</span><span>₹50</span></li>
+                <li><span>Bread Pakora</span><span>₹70</span></li>
+                <li><span>Vada Pav</span><span>₹50</span></li>
+                <li><span>Cheesy Garlic Bread</span><span>₹110</span></li>
+                <li><span>Misto Special Maggi</span><span>₹90</span></li>
+                <li><span>Loaded Nachos</span><span>₹180</span></li>
+              </ul>
+            </div>
+            <div class="menu-col">
+              <h4 class="menu-category">SWEETS</h4>
+              <ul class="menu-list">
+                <li><span>Gulab Jamun (2 pcs)</span><span>₹60</span></li>
+                <li><span>Brownie</span><span>₹100</span></li>
+                <li><span>Cookie of the Day</span><span>₹50</span></li>
+                <li><span>Affogato</span><span>₹160</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /menu-panels -->
+    </div><!-- /menu-card -->
+  </section>
+
+  <!-- ============================================================
+       TAPROOM / INTERIOR SECTION
+  ============================================================ -->
+  <section id="taproom" class="taproom-section">
+    <div class="taproom-inner">
+      <div class="taproom-text">
+        <p class="section-overline">The Vibe</p>
+        <h2 class="section-heading dancing">Our Cafe Space</h2>
+        <p class="section-body">
+          Located in the peaceful Nandanvan neighbourhood of Nagpur, Misto Cafe offers a warm, modern
+          ambience — perfect for chilling with friends, working on your laptop, or just unwinding after a long day.
+          Cozy seating, warm lighting, and great music set the tone for your evening.
+        </p>
+        <p class="section-body">
+          We're open for dine-in, takeaway, and delivery. Walk in anytime between 3 PM and 11 PM,
+          seven days a week. Weekend evenings fill up fast — come in early or reserve your table!
+        </p>
+        <div class="taproom-features">
+          <div class="taproom-feature">
+            <span class="feature-icon">🛋️</span>
+            <span>Cozy Seating</span>
+          </div>
+          <div class="taproom-feature">
+            <span class="feature-icon">💡</span>
+            <span>Warm Ambience</span>
+          </div>
+          <div class="taproom-feature">
+            <span class="feature-icon">🌿</span>
+            <span>Indoor Plants</span>
+          </div>
+          <div class="taproom-feature">
+            <span class="feature-icon">🎵</span>
+            <span>Chill Music</span>
+          </div>
+        </div>
+        <a href="#visit" class="btn btn-primary" style="margin-top:2rem">Plan Your Visit →</a>
+      </div>
+      <div class="taproom-image-wrap">
+        <img src="images/interior.png" alt="Misto Cafe interior – cozy coffee shop in Nagpur" loading="lazy"
+          class="taproom-image" />
+        <div class="taproom-img-badge">
+          <span>Dine-in</span>
+          <span>+ Delivery</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       OUTDOOR / PATIO SECTION
+  ============================================================ -->
+  <section class="patio-section">
+    <div class="patio-inner">
+      <div class="patio-image-wrap">
+        <img src="images/patio.png" alt="mistocafe patio – outdoor seating with string lights" loading="lazy"
+          class="patio-image" />
+      </div>
+      <div class="patio-text">
+        <p class="section-overline">Outdoor</p>
+        <h2 class="section-heading dancing">Our Outdoor Seating</h2>
+        <p class="section-body">
+          Enjoy the pleasant Nagpur evenings in our open-air seating area — lit with warm string lights and
+          surrounded by greenery. The perfect setting for a casual coffee chat or a relaxing evening
+          under the stars with your favourite cold brew.
+        </p>
+        <div class="patio-chips">
+          <span class="chip">Open Air Seating</span>
+          <span class="chip">Reservations Available</span>
+          <span class="chip">WhatsApp Ordering</span>
+          <span class="chip">String Lights Ambience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT — FULL
+  ============================================================ -->
+  <section id="about" class="about-section">
+    <div class="about-inner">
+      <div class="about-content">
+        <p class="section-overline">Our Story</p>
+        <h2 class="section-heading dancing">Built for Coffee Lovers</h2>
+        <div class="about-body-grid">
+          <p>
+            Misto Cafe was born out of a passion for great coffee and great company. We opened in 2025
+            with a clear vision — to create Nagpur's most welcoming coffee destination where every cup
+            is an experience and every visit becomes a memory.
+          </p>
+          <p>
+            Located in the quiet lane of Darshan Colony, Nandanvan, our cafe serves the Nagpur community
+            with premium coffees, refreshing cold drinks, and delicious bites — all at honest, affordable
+            Indian prices. From your first sip to your last bite, Misto Cafe feels like home.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="about-stat">
+            <span class="stat-number">5.0</span>
+            <span class="stat-label">Google Rating ⭐</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-number">25+</span>
+            <span class="stat-label">Happy Reviews</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-number">₹200</span>
+            <span class="stat-label">Starting Price/Person</span>
+          </div>
+          <div class="about-stat">
+            <span class="stat-number">2025</span>
+            <span class="stat-label">Established</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOURS & LOCATION
+  ============================================================ -->
+  <section id="visit" class="visit-section">
+    <div class="visit-inner">
+      <div class="visit-hours visit-card">
+        <p class="section-overline">When to Find Us</p>
+        <h3>Hours</h3>
+        <div class="hours-sticker">
+          <span>Open</span>
+          <span>Daily</span>
+          <span class="hours-big">3pm–11pm</span>
+        </div>
+        <table class="hours-table">
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td>3:00 PM – 11:00 PM</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="hours-note">
+          <p>☕ Coffee &amp; Beverages: All day</p>
+          <p>🥤 Cold Drinks &amp; Bites: Available till close</p>
+        </div>
+      </div>
+
+      <div class="visit-location visit-card">
+        <p class="section-overline">Where to Find Us</p>
+        <h3>Location</h3>
+        <address class="visit-address">
+          <strong>Misto Cafe</strong><br />
+          Ews, 471, Darshan Colony Main Rd<br />
+          Sadbhawana Nagar, Nandanvan<br />
+          Nagpur, Maharashtra 440024
+        </address>
+        <div class="visit-contact">
+          <p><a href="tel:+910000000000">📞 Call Us on Google Maps</a></p>
+          <p><a href="https://maps.app.goo.gl/EXpVj6obzuxMExRp6" target="_blank" rel="noopener">📍 View on Google
+              Maps</a></p>
+        </div>
+        <div class="visit-social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            Instagram
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+            Facebook
+          </a>
+          <a href="https://maps.app.goo.gl/EXpVj6obzuxMExRp6" class="social-link" aria-label="Google Maps"
+            target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+            Google Maps
+          </a>
+        </div>
+        <a id="reserveBtn2" href="#" class="btn btn-primary"
+          style="margin-top:1.5rem; display:inline-block; width:100%; text-align:center;">Reserve a Table</a>
+      </div>
+
+      <div class="visit-map visit-card">
+        <p class="section-overline">Getting Here</p>
+        <h3>Find Us</h3>
+        <div class="map-placeholder">
+          <div class="map-inner">
+            <div class="map-pin">📍</div>
+            <p>Darshan Colony Main Rd</p>
+            <p>Nandanvan, Nagpur 440024</p>
+            <a href="https://maps.app.goo.gl/EXpVj6obzuxMExRp6" target="_blank" rel="noopener" class="btn btn-ghost"
+              style="margin-top:1rem">Open in Google Maps →</a>
+          </div>
+        </div>
+        <div class="parking-info">
+          <p><strong>🚗 Parking:</strong> Street parking available near Darshan Colony.</p>
+          <p><strong>🛵 Two-Wheeler:</strong> Parking space available outside.</p>
+          <p><strong>🚌 Transit:</strong> Easily accessible via Nandanvan auto routes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">mistocafe</div>
+        <p class="footer-tagline">Premium Coffee Shop · Nagpur</p>
+        <p class="footer-est">Est. 2025</p>
+      </div>
+      <div class="footer-links">
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#taproom">The Taproom</a>
+          <a href="#about">About</a>
+          <a href="#visit">Hours &amp; Location</a>
+        </nav>
+      </div>
+      <div class="footer-hours">
+        <p><strong>Mon – Sun:</strong> 3:00 PM – 11:00 PM</p>
+        <p><strong>📍</strong> Nandanvan, Nagpur 440024</p>
+        <p><strong>⭐</strong> 5.0 Rating on Google Maps</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Misto Cafe, Nagpur. All rights reserved.</p>
+      <p>Crafted with ☕ &amp; ❤️ in Nagpur</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       RESERVATION MODAL
+  ============================================================ -->
+  <div class="modal-overlay" id="reservationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <p class="section-overline">Make a Reservation</p>
+        <h3 id="modalTitle" class="dancing">Reserve Your Spot</h3>
+      </div>
+      <form class="reservation-form" id="reservationForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-name">Name *</label>
+            <input type="text" id="res-name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="res-email">Email *</label>
+            <input type="email" id="res-email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-date">Date *</label>
+            <input type="date" id="res-date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="res-time">Time *</label>
+            <select id="res-time" name="time" required>
+              <option value="" disabled selected>Select time</option>
+              <option>7:00 AM</option>
+              <option>8:00 AM</option>
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+              <option>5:00 PM</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option>9:00 PM</option>
+              <option>10:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-guests">Party Size *</label>
+            <select id="res-guests" name="guests" required>
+              <option value="" disabled selected>Guests</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="res-area">Seating Preference</label>
+            <select id="res-area" name="area">
+              <option>No preference</option>
+              <option>Espresso Bar</option>
+              <option>Taproom</option>
+              <option>Garden Patio</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="res-notes">Notes / Special Requests</label>
+          <textarea id="res-notes" name="notes" rows="3" placeholder="Birthdays, accessibility needs, etc."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Request Reservation</button>
+        <p class="form-disclaimer">We'll confirm your booking via email within 24 hours.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
